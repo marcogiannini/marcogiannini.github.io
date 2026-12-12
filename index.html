@@ -325,6 +325,23 @@
             margin-bottom: 1rem;
         }
 
+        .card-title-link {
+            color: inherit;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .card-title-link i {
+            font-size: 0.8em;
+            color: var(--accent-color);
+        }
+
+        @media (hover: hover) {
+            .card-title-link:hover {
+                color: var(--accent-color);
+            }
+        }
+
         .card-desc {
             color: var(--text-secondary);
             font-size: 0.95rem;
@@ -619,6 +636,14 @@
                     <a href="https://podcasts.apple.com/it/podcast/il-podcast-di-marcos-box/id1477330224" target="_blank" aria-label="Apple Podcasts"><i class="fa-solid fa-podcast"></i></a>
                     <a href="https://www.youtube.com/@quellodelpacco/podcasts" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
                 </div>
+            </div>
+
+            <div class="card">
+                <i class="fa-brands fa-github card-icon"></i>
+                <h3 class="card-title"><a href="https://github.com/marcogiannini" target="_blank" class="card-title-link">Progetti su GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a></h3>
+                <p class="card-desc">
+                    Programmi open source che ho ideato e sviluppato, pensati per rendere Linux e la sicurezza digitale più semplici per tutti.
+                </p>
             </div>
 
             <div class="card">
