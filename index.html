@@ -319,6 +319,13 @@
             margin-bottom: 1.5rem;
         }
 
+        .card-icon-img {
+            width: 2.5rem;
+            height: 2.5rem;
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+
         .card-title {
             font-size: 1.4rem;
             color: var(--text-primary);
@@ -566,7 +573,6 @@
         </p>
         <div class="hero-buttons">
             <a href="#progetti" class="btn">Scopri i miei progetti</a>
-            <a href="https://quellodelpacco.it/marcogiannini.github.io/curriculum/Marco_Giannini_CV.pdf" target="_blank" class="btn btn-outline"><i class="fa-solid fa-file-pdf"></i> Visualizza CV</a>
         </div>
     </section>
 
@@ -607,21 +613,11 @@
         <div class="projects-grid">
             
             <div class="card">
-                <i class="fa-solid fa-box-open card-icon"></i>
-                <h3 class="card-title">Marco's Box</h3>
+                <img src="assets/img/marcosbox-logo.svg" alt="Logo di Marco's Box" class="card-icon-img">
+                <h3 class="card-title"><a href="https://www.marcosbox.org" target="_blank" class="card-title-link">Marco's Box <i class="fa-solid fa-arrow-up-right-from-square"></i></a></h3>
                 <p class="card-desc">
                     Il mio progetto principale: un blog, un podcast e un canale YouTube dedicati al mondo tech, a Linux e all'open source. 
                     Uno spazio dove la tecnologia viene spiegata, testata e discussa.
-                </p>
-                <a href="https://www.marcosbox.org" target="_blank" class="card-link">Visita Marco's Box <i class="fa-solid fa-arrow-right"></i></a>
-            </div>
-
-            <div class="card">
-                <i class="fa-solid fa-shield-halved card-icon"></i>
-                <h3 class="card-title">Privacy & Sicurezza</h3>
-                <p class="card-desc">
-                    Divulgazione focalizzata sulla sicurezza digitale e la privacy online. 
-                    Studio e condivido best practices, tool open-source e configurazioni per proteggere i propri dati nel web moderno.
                 </p>
             </div>
 
@@ -636,6 +632,15 @@
                     <a href="https://podcasts.apple.com/it/podcast/il-podcast-di-marcos-box/id1477330224" target="_blank" aria-label="Apple Podcasts"><i class="fa-solid fa-podcast"></i></a>
                     <a href="https://www.youtube.com/@quellodelpacco/podcasts" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
                 </div>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-shield-halved card-icon"></i>
+                <h3 class="card-title">Privacy & Sicurezza</h3>
+                <p class="card-desc">
+                    Divulgazione focalizzata sulla sicurezza digitale e la privacy online. 
+                    Studio e condivido best practices, tool open-source e configurazioni per proteggere i propri dati nel web moderno.
+                </p>
             </div>
 
             <div class="card">
@@ -658,6 +663,14 @@
                     <li><i class="fa-solid fa-headphones-simple"></i> Musica</li>
                     <li><i class="fa-solid fa-film"></i> Cinema</li>
                 </ul>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-file-lines card-icon"></i>
+                <h3 class="card-title"><a href="curriculum/Marco_Giannini_CV.pdf" target="_blank" class="card-title-link">Curriculum Vitae <i class="fa-solid fa-arrow-up-right-from-square"></i></a></h3>
+                <p class="card-desc">
+                    Esperienze, competenze e formazione: il mio percorso professionale raccolto in un unico documento, da consultare o scaricare in PDF.
+                </p>
             </div>
 
         </div>
