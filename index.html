@@ -4,6 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Marco Giannini | Quello del pacco</title>
+    <meta name="description" content="Marco Giannini, “Quello del pacco”: ideatore di Marco's Box, blog, podcast e canale YouTube su Linux, open source e privacy digitale, e autore di programmi open source.">
+    <meta name="author" content="Marco Giannini">
+    <link rel="canonical" href="https://quellodelpacco.it/">
+    <meta name="theme-color" content="#0a0e17">
+
+    <!-- Icone del sito -->
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+    <!-- Anteprima quando il link viene condiviso (Telegram, WhatsApp, LinkedIn, Mastodon...) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="it_IT">
+    <meta property="og:site_name" content="Quello del pacco">
+    <meta property="og:url" content="https://quellodelpacco.it/">
+    <meta property="og:title" content="Marco Giannini | Quello del pacco">
+    <meta property="og:description" content="Marco Giannini, “Quello del pacco”: ideatore di Marco's Box, blog, podcast e canale YouTube su Linux, open source e privacy digitale, e autore di programmi open source.">
+    <meta property="og:image" content="https://quellodelpacco.it/assets/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Marco Giannini, Quello del pacco">
+    <meta name="twitter:card" content="summary_large_image">
     
     <!-- Fonts: Inter per la leggibilità, Fira Code per il tocco "Tech/Linux" -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,7 +41,7 @@
             --bg-card: #111827; 
             --bg-card-hover: #1f2937;
             --accent-color: #ff8a1f; 
-            --accent-glow: rgba(0, 255, 204, 0.4);
+            --accent-glow: rgba(255, 138, 31, 0.4);
             --text-primary: #f3f4f6;
             --text-secondary: #9ca3af;
             
@@ -560,7 +582,10 @@
     </header>
 
     <section id="home" class="hero">
-        <img src="https://quellodelpacco.it/assets/img/marcogiannini.jpg" alt="Foto Profilo di Marco Giannini" class="profile-pic">
+        <picture>
+            <source srcset="assets/img/marcogiannini-300.webp" type="image/webp">
+            <img src="assets/img/marcogiannini-300.jpg" alt="Foto profilo di Marco Giannini" class="profile-pic" width="150" height="150">
+        </picture>
         <p class="hero-prefix">~$ whoami</p>
         <h1>Marco Giannini</h1>
         <h2>Quello del pacco</h2>
@@ -568,8 +593,8 @@
             <span id="typewriter-text"></span><span class="typing-cursor"></span>
         </div>
         <p style="color: var(--text-secondary); max-width: 500px; margin-bottom: 3rem;">
-            Specializzato in documentazione tecnica, amministrazione IT e divulgazione tecnologica. 
-            Appassionato del mondo open-source e della creatività digitale.
+            Divulgo Linux, open source e privacy digitale con Marco's Box: articoli, podcast e video
+            per rendere la tecnologia alla portata di tutti.
         </p>
         <div class="hero-buttons">
             <a href="#progetti" class="btn">Scopri i miei progetti</a>
@@ -592,7 +617,7 @@
                 </p>
                 <p>
                     Dal punto di vista professionale, ho un solido background nella gestione di <strong>documentazione tecnica e amministrativa</strong>. 
-                    Le mie esperienze, in particolare presso <em>Fondedil S.r.l.</em> e nel settore dell'<em>amministrazione condominiale e immobiliare</em>, 
+                    Le mie esperienze negli <em>studi tecnici</em> e nel settore dell'<em>amministrazione condominiale e immobiliare</em> 
                     mi hanno dotato di precisione, capacità di problem-solving e un'attitudine metodica che applico anche nei miei progetti digitali.
                 </p>
             </div>
@@ -690,7 +715,7 @@
                     <i class="fa-brands fa-github"></i>
                     <span>GitHub</span>
                 </a>
-                <a href="https://it.linkedin.com/pub/marco-giannini/51/979/a4a/" target="_blank" class="social-item">
+                <a href="https://www.linkedin.com/in/marco-giannini-a4a97951/" target="_blank" class="social-item">
                     <i class="fa-brands fa-linkedin"></i>
                     <span>LinkedIn</span>
                 </a>
@@ -721,7 +746,7 @@
     <footer>
         <div class="social-links">
             <a href="https://github.com/marcogiannini" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-            <a href="https://it.linkedin.com/pub/marco-giannini/51/979/a4a/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.linkedin.com/in/marco-giannini-a4a97951/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
             <a href="https://youtube.com/@quellodelpacco" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
             <a href="https://twitter.com/Marcooo83" target="_blank" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
             <a href="https://mastodon.uno/@magi" target="_blank" aria-label="Mastodon"><i class="fa-brands fa-mastodon"></i></a>
@@ -729,11 +754,12 @@
             <a href="https://www.facebook.com/pages/Marcos-Box/204256869707263" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
         </div>
         <p class="copyright">
-            <i class="fa-solid fa-code" style="color: var(--accent-color);"></i> & Progettato da Marco Giannini &copy; 2026.
+            <i class="fa-solid fa-code" style="color: var(--accent-color);"></i> & Progettato da Marco Giannini &copy; <span id="anno-corrente">2026</span>.
         </p>
     </footer>
 
     <script>
+        document.getElementById('anno-corrente').textContent = new Date().getFullYear();
         // Menu Mobile Toggle
         const mobileMenu = document.getElementById('mobile-menu');
         const navLinks = document.getElementById('nav-links');
