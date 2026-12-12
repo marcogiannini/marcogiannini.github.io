@@ -402,11 +402,14 @@
 
         .contact-section {
             text-align: center;
-            max-width: 600px;
+            max-width: 900px;
             margin: 0 auto;
         }
 
         .contact-section p {
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
             color: var(--text-secondary);
             margin-bottom: 2rem;
             font-size: 1.1rem;
@@ -470,6 +473,16 @@
             gap: 2.5rem;
             margin-top: 3.5rem;
             flex-wrap: wrap;
+        }
+
+        /* Su schermi stretti: icone su due righe da 4 e 3 */
+        @media (max-width: 760px) {
+            .social-grid {
+                gap: 1.75rem 0;
+            }
+            .social-grid .social-item {
+                flex: 0 0 25%;
+            }
         }
 
         .social-item {
