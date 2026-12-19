@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina non trovata | Marco Giannini</title>
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#0a0e17">
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/assets/img/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+    <style>
+        @font-face {
+            font-family: 'Inter';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url('/assets/fonts/inter-latin-400-normal.woff2') format('woff2');
+        }
+        @font-face {
+            font-family: 'Fira Code';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url('/assets/fonts/fira-code-latin-400-normal.woff2') format('woff2');
+        }
+        @font-face {
+            font-family: 'Fira Code';
+            font-style: normal;
+            font-weight: 600;
+            font-display: swap;
+            src: url('/assets/fonts/fira-code-latin-600-normal.woff2') format('woff2');
+        }
+
+        :root {
+            --bg-main: #0a0e17;
+            --bg-card: #111827;
+            --accent-color: #ff8a1f;
+            --accent-glow: rgba(255, 138, 31, 0.4);
+            --text-primary: #f3f4f6;
+            --text-secondary: #9ca3af;
+            --font-main: 'Inter', sans-serif;
+            --font-tech: 'Fira Code', monospace;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 2.5rem;
+            padding: 2rem 1.25rem;
+            background: var(--bg-main);
+            color: var(--text-primary);
+            font-family: var(--font-main);
+        }
+
+        .logo {
+            font-family: var(--font-tech);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--accent-color);
+            margin-left: 0.6rem;
+        }
+
+        .code {
+            font-family: var(--font-tech);
+            font-weight: 600;
+            font-size: clamp(5rem, 20vw, 9rem);
+            line-height: 1;
+            color: var(--accent-color);
+            text-shadow: 0 0 30px var(--accent-glow);
+        }
+
+        .terminal {
+            width: 100%;
+            max-width: 640px;
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 138, 31, 0.2);
+            border-radius: 8px;
+            overflow: hidden;
+            font-family: var(--font-tech);
+            font-size: 0.95rem;
+        }
+
+        .terminal-bar {
+            display: flex;
+            gap: 0.4rem;
+            padding: 0.7rem 1rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .terminal-bar span {
+            width: 0.7rem;
+            height: 0.7rem;
+            border-radius: 50%;
+            background: #374151;
+        }
+
+        .terminal-body {
+            padding: 1.25rem 1.25rem 1.5rem;
+            line-height: 1.8;
+            overflow-wrap: anywhere;
+        }
+
+        .prompt {
+            color: var(--accent-color);
+        }
+
+        .error {
+            color: var(--text-secondary);
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 0.6em;
+            height: 1.1em;
+            vertical-align: -0.2em;
+            background: var(--accent-color);
+            animation: blink 1s step-end infinite;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            color: var(--accent-color);
+            border: 1px solid var(--accent-color);
+            border-radius: 4px;
+            font-family: var(--font-tech);
+            text-decoration: none;
+            transition: background 0.3s, box-shadow 0.3s;
+        }
+
+        @media (hover: hover) {
+            .btn:hover {
+                background: rgba(255, 138, 31, 0.1);
+                box-shadow: 0 0 15px var(--accent-glow);
+            }
+        }
+
+        a:focus-visible {
+            outline: 2px solid var(--accent-color);
+            outline-offset: 4px;
+            border-radius: 4px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .cursor { animation: none; }
+            .btn { transition: none; }
+        }
+    </style>
+</head>
+<body>
+    <a href="/" class="logo">&gt;_ marco<span>giannini</span></a>
+
+    <div class="code" aria-hidden="true">404</div>
+
+    <div class="terminal" role="img" aria-label="Pagina non trovata">
+        <div class="terminal-bar"><span></span><span></span><span></span></div>
+        <div class="terminal-body">
+            <div><span class="prompt">~$</span> cd <span id="percorso">/pagina-richiesta</span></div>
+            <div class="error">bash: cd: <span id="percorso-errore">/pagina-richiesta</span>: No such file or directory</div>
+            <div class="error">La pagina che cerchi non esiste o è stata spostata.</div>
+            <div><span class="prompt">~$</span> <span class="cursor"></span></div>
+        </div>
+    </div>
+
+    <a href="/" class="btn">cd ~ &nbsp;Torna alla home</a>
+
+    <script>
+        const percorso = decodeURIComponent(window.location.pathname);
+        document.getElementById('percorso').textContent = percorso;
+        document.getElementById('percorso-errore').textContent = percorso;
+    </script>
+</body>
+</html>
